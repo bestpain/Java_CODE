@@ -1,0 +1,3161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="6" failures="6" errors="0" time="8.758">
+  <testsuite name="main.test.js" errors="0" failures="6" skipped="0" timestamp="2023-10-06T05:58:11" time="8.332" tests="6">
+    <testcase classname="global tests › food list tests" name="items are displayed" time="1.06">
+      <failure>TestingLibraryElementError: Unable to find an element with the text: /16/. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+&lt;body&gt;
+  &lt;div&gt;
+    &lt;article
+      class=&quot;dashboard_container&quot;
+    &gt;
+      &lt;div
+        class=&quot;dashboard-form&quot;
+      &gt;
+        &lt;h4
+          style=&quot;text-align: left; text-transform: uppercase;&quot;
+        &gt;
+          Food items
+        &lt;/h4&gt;
+        &lt;div
+          style=&quot;display: grid; background: rgb(144, 164, 174);&quot;
+        /&gt;
+        &lt;div
+          class=&quot;error&quot;
+          style=&quot;max-width: undefined; background: rgb(129, 199, 132); color: white;&quot;
+        &gt;
+          &lt;h4
+            style=&quot;text-transform: none;&quot;
+          &gt;
+            There are no items in list
+          &lt;/h4&gt;
+        &lt;/div&gt;
+        &lt;h4
+          style=&quot;text-align: left; text-transform: uppercase;&quot;
+        &gt;
+          Add new food item
+        &lt;/h4&gt;
+        &lt;form
+          class=&quot;dashboard-form&quot;
+        &gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;dashboard-grid&quot;
+          &gt;
+            &lt;div
+              class=&quot;form-control&quot;
+            &gt;
+              &lt;label
+                class=&quot;text&quot;
+                for=&quot;name&quot;
+                style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+              &gt;
+                Name
+              &lt;/label&gt;
+              &lt;input
+                id=&quot;name&quot;
+                name=&quot;name&quot;
+                required=&quot;&quot;
+                type=&quot;text&quot;
+                value=&quot;&quot;
+              /&gt;
+            &lt;/div&gt;
+            &lt;div
+              class=&quot;form-control&quot;
+            &gt;
+              &lt;label
+                class=&quot;text&quot;
+                for=&quot;name&quot;
+                style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+              &gt;
+                Calories
+              &lt;/label&gt;
+              &lt;input
+                id=&quot;calories&quot;
+                name=&quot;calories&quot;
+                required=&quot;&quot;
+                type=&quot;number&quot;
+                value=&quot;0&quot;
+              /&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;grid-item&quot;
+          &gt;
+            &lt;button
+              id=&quot;submit&quot;
+              style=&quot;margin-top: 10px; padding: 0.5rem 1rem; font-size: 0.9rem; text-transform: uppercase; background: rgb(1, 117, 250);&quot;
+              type=&quot;submit&quot;
+            &gt;
+              Submit
+            &lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/form&gt;
+      &lt;/div&gt;
+    &lt;/article&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+
+&lt;html&gt;
+  &lt;head /&gt;
+  &lt;body&gt;
+    &lt;div&gt;
+      &lt;article
+        class=&quot;dashboard_container&quot;
+      &gt;
+        &lt;div
+          class=&quot;dashboard-form&quot;
+        &gt;
+          &lt;h4
+            style=&quot;text-align: left; text-transform: uppercase;&quot;
+          &gt;
+            Food items
+          &lt;/h4&gt;
+          &lt;div
+            style=&quot;display: grid; background: rgb(144, 164, 174);&quot;
+          /&gt;
+          &lt;div
+            class=&quot;error&quot;
+            style=&quot;max-width: undefined; background: rgb(129, 199, 132); color: white;&quot;
+          &gt;
+            &lt;h4
+              style=&quot;text-transform: none;&quot;
+            &gt;
+              There are no items in list
+            &lt;/h4&gt;
+          &lt;/div&gt;
+          &lt;h4
+            style=&quot;text-align: left; text-transform: uppercase;&quot;
+          &gt;
+            Add new food item
+          &lt;/h4&gt;
+          &lt;form
+            class=&quot;dashboard-form&quot;
+          &gt;
+            &lt;br /&gt;
+            &lt;div
+              class=&quot;dashboard-grid&quot;
+            &gt;
+              &lt;div
+                class=&quot;form-control&quot;
+              &gt;
+                &lt;label
+                  class=&quot;text&quot;
+                  for=&quot;name&quot;
+                  style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+                &gt;
+                  Name
+                &lt;/label&gt;
+                &lt;input
+                  id=&quot;name&quot;
+                  name=&quot;name&quot;
+                  required=&quot;&quot;
+                  type=&quot;text&quot;
+                  value=&quot;&quot;
+                /&gt;
+              &lt;/div&gt;
+              &lt;div
+                class=&quot;form-control&quot;
+              &gt;
+                &lt;label
+                  class=&quot;text&quot;
+                  for=&quot;name&quot;
+                  style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+                &gt;
+                  Calories
+                &lt;/label&gt;
+                &lt;input
+                  id=&quot;calories&quot;
+                  name=&quot;calories&quot;
+                  required=&quot;&quot;
+                  type=&quot;number&quot;
+                  value=&quot;0&quot;
+                /&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;br /&gt;
+            &lt;div
+              class=&quot;grid-item&quot;
+            &gt;
+              &lt;button
+                id=&quot;submit&quot;
+                style=&quot;margin-top: 10px; padding: 0.5rem 1rem; font-size: 0.9rem; text-transform: uppercase; background: rgb(1, 117, 250);&quot;
+                type=&quot;submit&quot;
+              &gt;
+                Submit
+              &lt;/button&gt;
+            &lt;/div&gt;
+          &lt;/form&gt;
+        &lt;/div&gt;
+      &lt;/article&gt;
+    &lt;/div&gt;
+  &lt;/body&gt;
+&lt;/html&gt;Error: Unable to find an element with the text: /16/. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+&lt;body&gt;
+  &lt;div&gt;
+    &lt;article
+      class=&quot;dashboard_container&quot;
+    &gt;
+      &lt;div
+        class=&quot;dashboard-form&quot;
+      &gt;
+        &lt;h4
+          style=&quot;text-align: left; text-transform: uppercase;&quot;
+        &gt;
+          Food items
+        &lt;/h4&gt;
+        &lt;div
+          style=&quot;display: grid; background: rgb(144, 164, 174);&quot;
+        /&gt;
+        &lt;div
+          class=&quot;error&quot;
+          style=&quot;max-width: undefined; background: rgb(129, 199, 132); color: white;&quot;
+        &gt;
+          &lt;h4
+            style=&quot;text-transform: none;&quot;
+          &gt;
+            There are no items in list
+          &lt;/h4&gt;
+        &lt;/div&gt;
+        &lt;h4
+          style=&quot;text-align: left; text-transform: uppercase;&quot;
+        &gt;
+          Add new food item
+        &lt;/h4&gt;
+        &lt;form
+          class=&quot;dashboard-form&quot;
+        &gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;dashboard-grid&quot;
+          &gt;
+            &lt;div
+              class=&quot;form-control&quot;
+            &gt;
+              &lt;label
+                class=&quot;text&quot;
+                for=&quot;name&quot;
+                style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+              &gt;
+                Name
+              &lt;/label&gt;
+              &lt;input
+                id=&quot;name&quot;
+                name=&quot;name&quot;
+                required=&quot;&quot;
+                type=&quot;text&quot;
+                value=&quot;&quot;
+              /&gt;
+            &lt;/div&gt;
+            &lt;div
+              class=&quot;form-control&quot;
+            &gt;
+              &lt;label
+                class=&quot;text&quot;
+                for=&quot;name&quot;
+                style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+              &gt;
+                Calories
+              &lt;/label&gt;
+              &lt;input
+                id=&quot;calories&quot;
+                name=&quot;calories&quot;
+                required=&quot;&quot;
+                type=&quot;number&quot;
+                value=&quot;0&quot;
+              /&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;grid-item&quot;
+          &gt;
+            &lt;button
+              id=&quot;submit&quot;
+              style=&quot;margin-top: 10px; padding: 0.5rem 1rem; font-size: 0.9rem; text-transform: uppercase; background: rgb(1, 117, 250);&quot;
+              type=&quot;submit&quot;
+            &gt;
+              Submit
+            &lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/form&gt;
+      &lt;/div&gt;
+    &lt;/article&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+    at waitForWrapper (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/@testing-library/dom/dist/wait-for.js:173:27)
+    at _callee$ (/home/hackerearth/Downloads/DietTracker/frontend/main.test.js:51:13)
+    at tryCatch (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/regenerator-runtime/runtime.js:63:40)
+    at Generator.invoke [as _invoke] (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/regenerator-runtime/runtime.js:293:22)
+    at Generator.next (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/regenerator-runtime/runtime.js:118:21)
+    at asyncGeneratorStep (/home/hackerearth/Downloads/DietTracker/frontend/main.test.js:31:103)
+    at _next (/home/hackerearth/Downloads/DietTracker/frontend/main.test.js:33:194)
+    at /home/hackerearth/Downloads/DietTracker/frontend/main.test.js:33:364
+    at new Promise (&lt;anonymous&gt;)
+    at Object.&lt;anonymous&gt; (/home/hackerearth/Downloads/DietTracker/frontend/main.test.js:33:97)
+    at Object.asyncJestTest (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/jest-jasmine2/build/jasmineAsyncInstall.js:106:37)
+    at /home/hackerearth/Downloads/DietTracker/frontend/node_modules/jest-jasmine2/build/queueRunner.js:45:12
+    at new Promise (&lt;anonymous&gt;)
+    at mapper (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/jest-jasmine2/build/queueRunner.js:28:19)
+    at /home/hackerearth/Downloads/DietTracker/frontend/node_modules/jest-jasmine2/build/queueRunner.js:75:41</failure>
+    </testcase>
+    <testcase classname="global tests › calorie limit tests" name="limit for given date is found and displayed" time="1.061">
+      <failure>TestingLibraryElementError: Unable to find an element with the text: /Calorie limit for given date was not found/. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+&lt;body&gt;
+  &lt;div&gt;
+    &lt;article
+      class=&quot;dashboard_container&quot;
+    &gt;
+      &lt;div
+        class=&quot;dashboard-form&quot;
+      &gt;
+        &lt;h4
+          style=&quot;text-align: left; text-transform: uppercase;&quot;
+        &gt;
+          Calorie limit
+        &lt;/h4&gt;
+        &lt;form
+          class=&quot;dashboard-form&quot;
+        &gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;dashboard-grid&quot;
+          &gt;
+            &lt;div
+              class=&quot;form-control&quot;
+            &gt;
+              &lt;label
+                class=&quot;text&quot;
+                style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+              &gt;
+                Date
+              &lt;/label&gt;
+              &lt;div
+                class=&quot;MuiFormControl-root MuiTextField-root&quot;
+              &gt;
+                &lt;div
+                  class=&quot;MuiInputBase-root MuiInput-root MuiInput-underline MuiInputBase-formControl MuiInput-formControl&quot;
+                &gt;
+                  &lt;input
+                    aria-invalid=&quot;false&quot;
+                    class=&quot;MuiInputBase-input MuiInput-input&quot;
+                    id=&quot;date&quot;
+                    type=&quot;date&quot;
+                    value=&quot;2022-02-14&quot;
+                  /&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;div
+              class=&quot;form-control&quot;
+            &gt;
+              &lt;label
+                class=&quot;text&quot;
+                for=&quot;limit&quot;
+                style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+              &gt;
+                Calorie limit
+              &lt;/label&gt;
+              &lt;input
+                id=&quot;limit&quot;
+                name=&quot;limit&quot;
+                required=&quot;&quot;
+                type=&quot;number&quot;
+                value=&quot;0&quot;
+              /&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;grid-item&quot;
+          &gt;
+            &lt;button
+              id=&quot;submit&quot;
+              style=&quot;margin-top: 10px; padding: 0.5rem 1rem; font-size: 0.9rem; text-transform: uppercase; background: rgb(1, 117, 250);&quot;
+              type=&quot;submit&quot;
+            &gt;
+              Submit
+            &lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/form&gt;
+      &lt;/div&gt;
+    &lt;/article&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;style
+      data-jss=&quot;&quot;
+      data-meta=&quot;MuiInputBase&quot;
+    &gt;
+      
+@keyframes mui-auto-fill {}
+@keyframes mui-auto-fill-cancel {}
+.MuiInputBase-root {
+  color: rgba(0, 0, 0, 0.87);
+  cursor: text;
+  display: inline-flex;
+  position: relative;
+  font-size: 1rem;
+  box-sizing: border-box;
+  align-items: center;
+  font-family: &quot;Roboto&quot;, &quot;Helvetica&quot;, &quot;Arial&quot;, sans-serif;
+  font-weight: 400;
+  line-height: 1.1876em;
+  letter-spacing: 0.00938em;
+}
+.MuiInputBase-root.Mui-disabled {
+  color: rgba(0, 0, 0, 0.38);
+  cursor: default;
+}
+.MuiInputBase-multiline {
+  padding: 6px 0 7px;
+}
+.MuiInputBase-multiline.MuiInputBase-marginDense {
+  padding-top: 3px;
+}
+.MuiInputBase-fullWidth {
+  width: 100%;
+}
+.MuiInputBase-input {
+  font: inherit;
+  color: currentColor;
+  width: 100%;
+  border: 0;
+  height: 1.1876em;
+  margin: 0;
+  display: block;
+  padding: 6px 0 7px;
+  min-width: 0;
+  background: none;
+  box-sizing: content-box;
+  animation-name: mui-auto-fill-cancel;
+  letter-spacing: inherit;
+  animation-duration: 10ms;
+  -webkit-tap-highlight-color: transparent;
+}
+.MuiInputBase-input::-webkit-input-placeholder {
+  color: currentColor;
+  opacity: 0.42;
+  transition: opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+}
+.MuiInputBase-input::-moz-placeholder {
+  color: currentColor;
+  opacity: 0.42;
+  transition: opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+}
+.MuiInputBase-input:-ms-input-placeholder {
+  color: currentColor;
+  opacity: 0.42;
+  transition: opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+}
+.MuiInputBase-input::-ms-input-placeholder {
+  color: currentColor;
+  opacity: 0.42;
+  transition: opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+}
+.MuiInputBase-input:focus {
+  outline: 0;
+}
+.MuiInputBase-input:invalid {
+  box-shadow: none;
+}
+.MuiInputBase-input::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+.MuiInputBase-input.Mui-disabled {
+  opacity: 1;
+}
+.MuiInputBase-input:-webkit-autofill {
+  animation-name: mui-auto-fill;
+  animation-duration: 5000s;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input::-webkit-input-placeholder {
+  opacity: 0 !important;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input::-moz-placeholder {
+  opacity: 0 !important;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input:-ms-input-placeholder {
+  opacity: 0 !important;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input::-ms-input-placeholder {
+  opacity: 0 !important;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input:focus::-webkit-input-placeholder {
+  opacity: 0.42;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input:focus::-moz-placeholder {
+  opacity: 0.42;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input:focus:-ms-input-placeholder {
+  opacity: 0.42;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input:focus::-ms-input-placeholder {
+  opacity: 0.42;
+}
+.MuiInputBase-inputMarginDense {
+  padding-top: 3px;
+}
+.MuiInputBase-inputMultiline {
+  height: auto;
+  resize: none;
+  padding: 0;
+}
+.MuiInputBase-inputTypeSearch {
+  -moz-appearance: textfield;
+  -webkit-appearance: textfield;
+}
+
+    &lt;/style&gt;
+    &lt;style
+      data-jss=&quot;&quot;
+      data-meta=&quot;MuiFormControl&quot;
+    &gt;
+      
+.MuiFormControl-root {
+  border: 0;
+  margin: 0;
+  display: inline-flex;
+  padding: 0;
+  position: relative;
+  min-width: 0;
+  flex-direction: column;
+  vertical-align: top;
+}
+.MuiFormControl-marginNormal {
+  margin-top: 16px;
+  margin-bottom: 8px;
+}
+.MuiFormControl-marginDense {
+  margin-top: 8px;
+  margin-bottom: 4px;
+}
+.MuiFormControl-fullWidth {
+  width: 100%;
+}
+
+    &lt;/style&gt;
+    &lt;style
+      data-jss=&quot;&quot;
+      data-meta=&quot;MuiInput&quot;
+    &gt;
+      
+.MuiInput-root {
+  position: relative;
+}
+label + .MuiInput-formControl {
+  margin-top: 16px;
+}
+.MuiInput-colorSecondary.MuiInput-underline:after {
+  border-bottom-color: #f50057;
+}
+.MuiInput-underline:after {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  content: &quot;&quot;;
+  position: absolute;
+  transform: scaleX(0);
+  transition: transform 200ms cubic-bezier(0.0, 0, 0.2, 1) 0ms;
+  border-bottom: 2px solid #3f51b5;
+  pointer-events: none;
+}
+.MuiInput-underline.Mui-focused:after {
+  transform: scaleX(1);
+}
+.MuiInput-underline.Mui-error:after {
+  transform: scaleX(1);
+  border-bottom-color: #f44336;
+}
+.MuiInput-underline:before {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  content: &quot;\00a0&quot;;
+  position: absolute;
+  transition: border-bottom-color 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.42);
+  pointer-events: none;
+}
+.MuiInput-underline:hover:not(.Mui-disabled):before {
+  border-bottom: 2px solid rgba(0, 0, 0, 0.87);
+}
+.MuiInput-underline.Mui-disabled:before {
+  border-bottom-style: dotted;
+}
+@media (hover: none) {
+  .MuiInput-underline:hover:not(.Mui-disabled):before {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.42);
+  }
+}
+
+    &lt;/style&gt;
+    &lt;style
+      data-jss=&quot;&quot;
+      data-meta=&quot;MuiTextField&quot;
+    &gt;
+      
+
+
+    &lt;/style&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;div&gt;
+      &lt;article
+        class=&quot;dashboard_container&quot;
+      &gt;
+        &lt;div
+          class=&quot;dashboard-form&quot;
+        &gt;
+          &lt;h4
+            style=&quot;text-align: left; text-transform: uppercase;&quot;
+          &gt;
+            Calorie limit
+          &lt;/h4&gt;
+          &lt;form
+            class=&quot;dashboard-form&quot;
+          &gt;
+            &lt;br /&gt;
+            &lt;div
+              class=&quot;dashboard-grid&quot;
+            &gt;
+              &lt;div
+                class=&quot;form-control&quot;
+              &gt;
+                &lt;label
+                  class=&quot;text&quot;
+                  style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+                &gt;
+                  Date
+                &lt;/label&gt;
+                &lt;div
+                  class=&quot;MuiFormControl-root MuiTextField-root&quot;
+                &gt;
+                  &lt;div
+                    class=&quot;MuiInputBase-root MuiInput-root MuiInput-underline MuiInputBase-formControl MuiInput-formControl&quot;
+                  &gt;
+                    &lt;input
+                      aria-invalid=&quot;false&quot;
+                      class=&quot;MuiInputBase-input MuiInput-input&quot;
+                      id=&quot;date&quot;
+                      type=&quot;date&quot;
+                      value=&quot;2022-02-14&quot;
+                    /&gt;
+                  &lt;/div&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+              &lt;div
+                class=&quot;form-control&quot;
+              &gt;
+                &lt;label
+                  class=&quot;text&quot;
+                  for=&quot;limit&quot;
+                  style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+                &gt;
+                  Calorie limit
+                &lt;/label&gt;
+                &lt;input
+                  id=&quot;limit&quot;
+                  name=&quot;limit&quot;
+                  required=&quot;&quot;
+                  type=&quot;number&quot;
+                  value=&quot;0&quot;
+                /&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;br /&gt;
+            &lt;div
+              class=&quot;grid-item&quot;
+            &gt;
+              &lt;button
+                id=&quot;submit&quot;
+                style=&quot;margin-top: 10px; padding: 0.5rem 1rem; font-size: 0.9rem; text-transform: uppercase; background: rgb(1, 117, 250);&quot;
+                type=&quot;submit&quot;
+              &gt;
+                Submit
+              &lt;/button&gt;
+            &lt;/div&gt;
+          &lt;/form&gt;
+        &lt;/div&gt;
+      &lt;/article&gt;
+    &lt;/div&gt;
+  &lt;/body&gt;
+&lt;/html&gt;Error: Unable to find an element with the text: /Calorie limit for given date was not found/. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+&lt;body&gt;
+  &lt;div&gt;
+    &lt;article
+      class=&quot;dashboard_container&quot;
+    &gt;
+      &lt;div
+        class=&quot;dashboard-form&quot;
+      &gt;
+        &lt;h4
+          style=&quot;text-align: left; text-transform: uppercase;&quot;
+        &gt;
+          Calorie limit
+        &lt;/h4&gt;
+        &lt;form
+          class=&quot;dashboard-form&quot;
+        &gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;dashboard-grid&quot;
+          &gt;
+            &lt;div
+              class=&quot;form-control&quot;
+            &gt;
+              &lt;label
+                class=&quot;text&quot;
+                style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+              &gt;
+                Date
+              &lt;/label&gt;
+              &lt;div
+                class=&quot;MuiFormControl-root MuiTextField-root&quot;
+              &gt;
+                &lt;div
+                  class=&quot;MuiInputBase-root MuiInput-root MuiInput-underline MuiInputBase-formControl MuiInput-formControl&quot;
+                &gt;
+                  &lt;input
+                    aria-invalid=&quot;false&quot;
+                    class=&quot;MuiInputBase-input MuiInput-input&quot;
+                    id=&quot;date&quot;
+                    type=&quot;date&quot;
+                    value=&quot;2022-02-14&quot;
+                  /&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;div
+              class=&quot;form-control&quot;
+            &gt;
+              &lt;label
+                class=&quot;text&quot;
+                for=&quot;limit&quot;
+                style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+              &gt;
+                Calorie limit
+              &lt;/label&gt;
+              &lt;input
+                id=&quot;limit&quot;
+                name=&quot;limit&quot;
+                required=&quot;&quot;
+                type=&quot;number&quot;
+                value=&quot;0&quot;
+              /&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;grid-item&quot;
+          &gt;
+            &lt;button
+              id=&quot;submit&quot;
+              style=&quot;margin-top: 10px; padding: 0.5rem 1rem; font-size: 0.9rem; text-transform: uppercase; background: rgb(1, 117, 250);&quot;
+              type=&quot;submit&quot;
+            &gt;
+              Submit
+            &lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/form&gt;
+      &lt;/div&gt;
+    &lt;/article&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+    at waitForWrapper (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/@testing-library/dom/dist/wait-for.js:173:27)
+    at _callee2$ (/home/hackerearth/Downloads/DietTracker/frontend/main.test.js:88:13)
+    at tryCatch (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/regenerator-runtime/runtime.js:63:40)
+    at Generator.invoke [as _invoke] (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/regenerator-runtime/runtime.js:293:22)
+    at Generator.next (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/regenerator-runtime/runtime.js:118:21)
+    at asyncGeneratorStep (/home/hackerearth/Downloads/DietTracker/frontend/main.test.js:31:103)
+    at _next (/home/hackerearth/Downloads/DietTracker/frontend/main.test.js:33:194)
+    at /home/hackerearth/Downloads/DietTracker/frontend/main.test.js:33:364
+    at new Promise (&lt;anonymous&gt;)
+    at Object.&lt;anonymous&gt; (/home/hackerearth/Downloads/DietTracker/frontend/main.test.js:33:97)
+    at Object.asyncJestTest (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/jest-jasmine2/build/jasmineAsyncInstall.js:106:37)
+    at /home/hackerearth/Downloads/DietTracker/frontend/node_modules/jest-jasmine2/build/queueRunner.js:45:12
+    at new Promise (&lt;anonymous&gt;)
+    at mapper (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/jest-jasmine2/build/queueRunner.js:28:19)
+    at /home/hackerearth/Downloads/DietTracker/frontend/node_modules/jest-jasmine2/build/queueRunner.js:75:41</failure>
+    </testcase>
+    <testcase classname="global tests › calorie limit tests" name="limit not found error message displayed" time="1.052">
+      <failure>TestingLibraryElementError: Unable to find an element with the text: /Calorie limit for given date was not found/. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+&lt;body&gt;
+  &lt;div&gt;
+    &lt;article
+      class=&quot;dashboard_container&quot;
+    &gt;
+      &lt;div
+        class=&quot;dashboard-form&quot;
+      &gt;
+        &lt;h4
+          style=&quot;text-align: left; text-transform: uppercase;&quot;
+        &gt;
+          Calorie limit
+        &lt;/h4&gt;
+        &lt;form
+          class=&quot;dashboard-form&quot;
+        &gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;dashboard-grid&quot;
+          &gt;
+            &lt;div
+              class=&quot;form-control&quot;
+            &gt;
+              &lt;label
+                class=&quot;text&quot;
+                style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+              &gt;
+                Date
+              &lt;/label&gt;
+              &lt;div
+                class=&quot;MuiFormControl-root MuiTextField-root&quot;
+              &gt;
+                &lt;div
+                  class=&quot;MuiInputBase-root MuiInput-root MuiInput-underline MuiInputBase-formControl MuiInput-formControl&quot;
+                &gt;
+                  &lt;input
+                    aria-invalid=&quot;false&quot;
+                    class=&quot;MuiInputBase-input MuiInput-input&quot;
+                    id=&quot;date&quot;
+                    type=&quot;date&quot;
+                    value=&quot;2022-02-14&quot;
+                  /&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;div
+              class=&quot;form-control&quot;
+            &gt;
+              &lt;label
+                class=&quot;text&quot;
+                for=&quot;limit&quot;
+                style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+              &gt;
+                Calorie limit
+              &lt;/label&gt;
+              &lt;input
+                id=&quot;limit&quot;
+                name=&quot;limit&quot;
+                required=&quot;&quot;
+                type=&quot;number&quot;
+                value=&quot;0&quot;
+              /&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;grid-item&quot;
+          &gt;
+            &lt;button
+              id=&quot;submit&quot;
+              style=&quot;margin-top: 10px; padding: 0.5rem 1rem; font-size: 0.9rem; text-transform: uppercase; background: rgb(1, 117, 250);&quot;
+              type=&quot;submit&quot;
+            &gt;
+              Submit
+            &lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/form&gt;
+      &lt;/div&gt;
+    &lt;/article&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;style
+      data-jss=&quot;&quot;
+      data-meta=&quot;MuiInputBase&quot;
+    &gt;
+      
+@keyframes mui-auto-fill {}
+@keyframes mui-auto-fill-cancel {}
+.MuiInputBase-root {
+  color: rgba(0, 0, 0, 0.87);
+  cursor: text;
+  display: inline-flex;
+  position: relative;
+  font-size: 1rem;
+  box-sizing: border-box;
+  align-items: center;
+  font-family: &quot;Roboto&quot;, &quot;Helvetica&quot;, &quot;Arial&quot;, sans-serif;
+  font-weight: 400;
+  line-height: 1.1876em;
+  letter-spacing: 0.00938em;
+}
+.MuiInputBase-root.Mui-disabled {
+  color: rgba(0, 0, 0, 0.38);
+  cursor: default;
+}
+.MuiInputBase-multiline {
+  padding: 6px 0 7px;
+}
+.MuiInputBase-multiline.MuiInputBase-marginDense {
+  padding-top: 3px;
+}
+.MuiInputBase-fullWidth {
+  width: 100%;
+}
+.MuiInputBase-input {
+  font: inherit;
+  color: currentColor;
+  width: 100%;
+  border: 0;
+  height: 1.1876em;
+  margin: 0;
+  display: block;
+  padding: 6px 0 7px;
+  min-width: 0;
+  background: none;
+  box-sizing: content-box;
+  animation-name: mui-auto-fill-cancel;
+  letter-spacing: inherit;
+  animation-duration: 10ms;
+  -webkit-tap-highlight-color: transparent;
+}
+.MuiInputBase-input::-webkit-input-placeholder {
+  color: currentColor;
+  opacity: 0.42;
+  transition: opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+}
+.MuiInputBase-input::-moz-placeholder {
+  color: currentColor;
+  opacity: 0.42;
+  transition: opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+}
+.MuiInputBase-input:-ms-input-placeholder {
+  color: currentColor;
+  opacity: 0.42;
+  transition: opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+}
+.MuiInputBase-input::-ms-input-placeholder {
+  color: currentColor;
+  opacity: 0.42;
+  transition: opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+}
+.MuiInputBase-input:focus {
+  outline: 0;
+}
+.MuiInputBase-input:invalid {
+  box-shadow: none;
+}
+.MuiInputBase-input::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+.MuiInputBase-input.Mui-disabled {
+  opacity: 1;
+}
+.MuiInputBase-input:-webkit-autofill {
+  animation-name: mui-auto-fill;
+  animation-duration: 5000s;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input::-webkit-input-placeholder {
+  opacity: 0 !important;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input::-moz-placeholder {
+  opacity: 0 !important;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input:-ms-input-placeholder {
+  opacity: 0 !important;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input::-ms-input-placeholder {
+  opacity: 0 !important;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input:focus::-webkit-input-placeholder {
+  opacity: 0.42;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input:focus::-moz-placeholder {
+  opacity: 0.42;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input:focus:-ms-input-placeholder {
+  opacity: 0.42;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input:focus::-ms-input-placeholder {
+  opacity: 0.42;
+}
+.MuiInputBase-inputMarginDense {
+  padding-top: 3px;
+}
+.MuiInputBase-inputMultiline {
+  height: auto;
+  resize: none;
+  padding: 0;
+}
+.MuiInputBase-inputTypeSearch {
+  -moz-appearance: textfield;
+  -webkit-appearance: textfield;
+}
+
+    &lt;/style&gt;
+    &lt;style
+      data-jss=&quot;&quot;
+      data-meta=&quot;MuiFormControl&quot;
+    &gt;
+      
+.MuiFormControl-root {
+  border: 0;
+  margin: 0;
+  display: inline-flex;
+  padding: 0;
+  position: relative;
+  min-width: 0;
+  flex-direction: column;
+  vertical-align: top;
+}
+.MuiFormControl-marginNormal {
+  margin-top: 16px;
+  margin-bottom: 8px;
+}
+.MuiFormControl-marginDense {
+  margin-top: 8px;
+  margin-bottom: 4px;
+}
+.MuiFormControl-fullWidth {
+  width: 100%;
+}
+
+    &lt;/style&gt;
+    &lt;style
+      data-jss=&quot;&quot;
+      data-meta=&quot;MuiInput&quot;
+    &gt;
+      
+.MuiInput-root {
+  position: relative;
+}
+label + .MuiInput-formControl {
+  margin-top: 16px;
+}
+.MuiInput-colorSecondary.MuiInput-underline:after {
+  border-bottom-color: #f50057;
+}
+.MuiInput-underline:after {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  content: &quot;&quot;;
+  position: absolute;
+  transform: scaleX(0);
+  transition: transform 200ms cubic-bezier(0.0, 0, 0.2, 1) 0ms;
+  border-bottom: 2px solid #3f51b5;
+  pointer-events: none;
+}
+.MuiInput-underline.Mui-focused:after {
+  transform: scaleX(1);
+}
+.MuiInput-underline.Mui-error:after {
+  transform: scaleX(1);
+  border-bottom-color: #f44336;
+}
+.MuiInput-underline:before {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  content: &quot;\00a0&quot;;
+  position: absolute;
+  transition: border-bottom-color 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.42);
+  pointer-events: none;
+}
+.MuiInput-underline:hover:not(.Mui-disabled):before {
+  border-bottom: 2px solid rgba(0, 0, 0, 0.87);
+}
+.MuiInput-underline.Mui-disabled:before {
+  border-bottom-style: dotted;
+}
+@media (hover: none) {
+  .MuiInput-underline:hover:not(.Mui-disabled):before {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.42);
+  }
+}
+
+    &lt;/style&gt;
+    &lt;style
+      data-jss=&quot;&quot;
+      data-meta=&quot;MuiTextField&quot;
+    &gt;
+      
+
+
+    &lt;/style&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;div&gt;
+      &lt;article
+        class=&quot;dashboard_container&quot;
+      &gt;
+        &lt;div
+          class=&quot;dashboard-form&quot;
+        &gt;
+          &lt;h4
+            style=&quot;text-align: left; text-transform: uppercase;&quot;
+          &gt;
+            Calorie limit
+          &lt;/h4&gt;
+          &lt;form
+            class=&quot;dashboard-form&quot;
+          &gt;
+            &lt;br /&gt;
+            &lt;div
+              class=&quot;dashboard-grid&quot;
+            &gt;
+              &lt;div
+                class=&quot;form-control&quot;
+              &gt;
+                &lt;label
+                  class=&quot;text&quot;
+                  style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+                &gt;
+                  Date
+                &lt;/label&gt;
+                &lt;div
+                  class=&quot;MuiFormControl-root MuiTextField-root&quot;
+                &gt;
+                  &lt;div
+                    class=&quot;MuiInputBase-root MuiInput-root MuiInput-underline MuiInputBase-formControl MuiInput-formControl&quot;
+                  &gt;
+                    &lt;input
+                      aria-invalid=&quot;false&quot;
+                      class=&quot;MuiInputBase-input MuiInput-input&quot;
+                      id=&quot;date&quot;
+                      type=&quot;date&quot;
+                      value=&quot;2022-02-14&quot;
+                    /&gt;
+                  &lt;/div&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+              &lt;div
+                class=&quot;form-control&quot;
+              &gt;
+                &lt;label
+                  class=&quot;text&quot;
+                  for=&quot;limit&quot;
+                  style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+                &gt;
+                  Calorie limit
+                &lt;/label&gt;
+                &lt;input
+                  id=&quot;limit&quot;
+                  name=&quot;limit&quot;
+                  required=&quot;&quot;
+                  type=&quot;number&quot;
+                  value=&quot;0&quot;
+                /&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;br /&gt;
+            &lt;div
+              class=&quot;grid-item&quot;
+            &gt;
+              &lt;button
+                id=&quot;submit&quot;
+                style=&quot;margin-top: 10px; padding: 0.5rem 1rem; font-size: 0.9rem; text-transform: uppercase; background: rgb(1, 117, 250);&quot;
+                type=&quot;submit&quot;
+              &gt;
+                Submit
+              &lt;/button&gt;
+            &lt;/div&gt;
+          &lt;/form&gt;
+        &lt;/div&gt;
+      &lt;/article&gt;
+    &lt;/div&gt;
+  &lt;/body&gt;
+&lt;/html&gt;Error: Unable to find an element with the text: /Calorie limit for given date was not found/. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+&lt;body&gt;
+  &lt;div&gt;
+    &lt;article
+      class=&quot;dashboard_container&quot;
+    &gt;
+      &lt;div
+        class=&quot;dashboard-form&quot;
+      &gt;
+        &lt;h4
+          style=&quot;text-align: left; text-transform: uppercase;&quot;
+        &gt;
+          Calorie limit
+        &lt;/h4&gt;
+        &lt;form
+          class=&quot;dashboard-form&quot;
+        &gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;dashboard-grid&quot;
+          &gt;
+            &lt;div
+              class=&quot;form-control&quot;
+            &gt;
+              &lt;label
+                class=&quot;text&quot;
+                style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+              &gt;
+                Date
+              &lt;/label&gt;
+              &lt;div
+                class=&quot;MuiFormControl-root MuiTextField-root&quot;
+              &gt;
+                &lt;div
+                  class=&quot;MuiInputBase-root MuiInput-root MuiInput-underline MuiInputBase-formControl MuiInput-formControl&quot;
+                &gt;
+                  &lt;input
+                    aria-invalid=&quot;false&quot;
+                    class=&quot;MuiInputBase-input MuiInput-input&quot;
+                    id=&quot;date&quot;
+                    type=&quot;date&quot;
+                    value=&quot;2022-02-14&quot;
+                  /&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;div
+              class=&quot;form-control&quot;
+            &gt;
+              &lt;label
+                class=&quot;text&quot;
+                for=&quot;limit&quot;
+                style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+              &gt;
+                Calorie limit
+              &lt;/label&gt;
+              &lt;input
+                id=&quot;limit&quot;
+                name=&quot;limit&quot;
+                required=&quot;&quot;
+                type=&quot;number&quot;
+                value=&quot;0&quot;
+              /&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;grid-item&quot;
+          &gt;
+            &lt;button
+              id=&quot;submit&quot;
+              style=&quot;margin-top: 10px; padding: 0.5rem 1rem; font-size: 0.9rem; text-transform: uppercase; background: rgb(1, 117, 250);&quot;
+              type=&quot;submit&quot;
+            &gt;
+              Submit
+            &lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/form&gt;
+      &lt;/div&gt;
+    &lt;/article&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+    at waitForWrapper (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/@testing-library/dom/dist/wait-for.js:173:27)
+    at _callee3$ (/home/hackerearth/Downloads/DietTracker/frontend/main.test.js:120:13)
+    at tryCatch (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/regenerator-runtime/runtime.js:63:40)
+    at Generator.invoke [as _invoke] (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/regenerator-runtime/runtime.js:293:22)
+    at Generator.next (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/regenerator-runtime/runtime.js:118:21)
+    at asyncGeneratorStep (/home/hackerearth/Downloads/DietTracker/frontend/main.test.js:31:103)
+    at _next (/home/hackerearth/Downloads/DietTracker/frontend/main.test.js:33:194)
+    at /home/hackerearth/Downloads/DietTracker/frontend/main.test.js:33:364
+    at new Promise (&lt;anonymous&gt;)
+    at Object.&lt;anonymous&gt; (/home/hackerearth/Downloads/DietTracker/frontend/main.test.js:33:97)
+    at Object.asyncJestTest (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/jest-jasmine2/build/jasmineAsyncInstall.js:106:37)
+    at /home/hackerearth/Downloads/DietTracker/frontend/node_modules/jest-jasmine2/build/queueRunner.js:45:12
+    at new Promise (&lt;anonymous&gt;)
+    at mapper (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/jest-jasmine2/build/queueRunner.js:28:19)
+    at /home/hackerearth/Downloads/DietTracker/frontend/node_modules/jest-jasmine2/build/queueRunner.js:75:41</failure>
+    </testcase>
+    <testcase classname="global tests › Diet tests" name="display diet details for given date" time="1.047">
+      <failure>TestingLibraryElementError: Unable to find an element with the text: /Diet for given date was not found/. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+&lt;body&gt;
+  &lt;div&gt;
+    &lt;article
+      class=&quot;dashboard_container&quot;
+    &gt;
+      &lt;div
+        class=&quot;dashboard-form&quot;
+      &gt;
+        &lt;br /&gt;
+        &lt;div
+          class=&quot;form-control&quot;
+        &gt;
+          &lt;label
+            class=&quot;text&quot;
+            style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+          &gt;
+            Date
+          &lt;/label&gt;
+          &lt;div
+            class=&quot;MuiFormControl-root MuiTextField-root&quot;
+          &gt;
+            &lt;div
+              class=&quot;MuiInputBase-root MuiInput-root MuiInput-underline MuiInputBase-formControl MuiInput-formControl&quot;
+            &gt;
+              &lt;input
+                aria-invalid=&quot;false&quot;
+                class=&quot;MuiInputBase-input MuiInput-input&quot;
+                id=&quot;date&quot;
+                type=&quot;date&quot;
+                value=&quot;2022-02-14&quot;
+              /&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;br /&gt;
+        &lt;h4
+          style=&quot;text-align: left; text-transform: uppercase;&quot;
+        &gt;
+          Food items consumed
+        &lt;/h4&gt;
+        &lt;div
+          style=&quot;display: grid; background: rgb(144, 164, 174);&quot;
+        /&gt;
+        &lt;div
+          class=&quot;error&quot;
+          style=&quot;max-width: undefined; background: rgb(129, 199, 132); color: white;&quot;
+        &gt;
+          &lt;h4
+            style=&quot;text-transform: none;&quot;
+          &gt;
+            There are no items in dietList
+          &lt;/h4&gt;
+        &lt;/div&gt;
+        &lt;br /&gt;
+        &lt;div
+          class=&quot;dashboard-grid&quot;
+        &gt;
+          &lt;div
+            style=&quot;display: grid; grid-template-columns: 1fr 1fr; font-weight: bold;&quot;
+          &gt;
+            &lt;div
+              id=&quot;limit&quot;
+            &gt;
+              Calorie limit: 
+              0
+            &lt;/div&gt;
+            &lt;div
+              id=&quot;total&quot;
+            &gt;
+              Current: 
+              0
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;form
+          class=&quot;dashboard-form&quot;
+        &gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;dashboard-grid&quot;
+          &gt;
+            &lt;div
+              style=&quot;display: grid; grid-template-columns: 1fr 1fr;&quot;
+            &gt;
+              &lt;div
+                class=&quot;form-control&quot;
+              &gt;
+                &lt;label
+                  class=&quot;text&quot;
+                  for=&quot;limit&quot;
+                  style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+                &gt;
+                  Quantity
+                &lt;/label&gt;
+                &lt;input
+                  id=&quot;quantity&quot;
+                  min=&quot;1&quot;
+                  name=&quot;quantity&quot;
+                  required=&quot;&quot;
+                  type=&quot;number&quot;
+                  value=&quot;1&quot;
+                /&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;br /&gt;
+          &lt;/div&gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;grid-item&quot;
+          &gt;
+            &lt;button
+              id=&quot;add&quot;
+              style=&quot;margin-top: 10px; padding: 0.5rem 1rem; font-size: 0.9rem; text-transform: uppercase; background: rgb(108, 125, 140); margin-right: 2rem;&quot;
+              type=&quot;button&quot;
+            &gt;
+              Add item
+            &lt;/button&gt;
+            &lt;button
+              id=&quot;submit&quot;
+              style=&quot;margin-top: 10px; padding: 0.5rem 1rem; font-size: 0.9rem; text-transform: uppercase; background: rgb(1, 117, 250);&quot;
+              type=&quot;submit&quot;
+            &gt;
+              Submit
+            &lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/form&gt;
+      &lt;/div&gt;
+    &lt;/article&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;style
+      data-jss=&quot;&quot;
+      data-meta=&quot;MuiInputBase&quot;
+    &gt;
+      
+@keyframes mui-auto-fill {}
+@keyframes mui-auto-fill-cancel {}
+.MuiInputBase-root {
+  color: rgba(0, 0, 0, 0.87);
+  cursor: text;
+  display: inline-flex;
+  position: relative;
+  font-size: 1rem;
+  box-sizing: border-box;
+  align-items: center;
+  font-family: &quot;Roboto&quot;, &quot;Helvetica&quot;, &quot;Arial&quot;, sans-serif;
+  font-weight: 400;
+  line-height: 1.1876em;
+  letter-spacing: 0.00938em;
+}
+.MuiInputBase-root.Mui-disabled {
+  color: rgba(0, 0, 0, 0.38);
+  cursor: default;
+}
+.MuiInputBase-multiline {
+  padding: 6px 0 7px;
+}
+.MuiInputBase-multiline.MuiInputBase-marginDense {
+  padding-top: 3px;
+}
+.MuiInputBase-fullWidth {
+  width: 100%;
+}
+.MuiInputBase-input {
+  font: inherit;
+  color: currentColor;
+  width: 100%;
+  border: 0;
+  height: 1.1876em;
+  margin: 0;
+  display: block;
+  padding: 6px 0 7px;
+  min-width: 0;
+  background: none;
+  box-sizing: content-box;
+  animation-name: mui-auto-fill-cancel;
+  letter-spacing: inherit;
+  animation-duration: 10ms;
+  -webkit-tap-highlight-color: transparent;
+}
+.MuiInputBase-input::-webkit-input-placeholder {
+  color: currentColor;
+  opacity: 0.42;
+  transition: opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+}
+.MuiInputBase-input::-moz-placeholder {
+  color: currentColor;
+  opacity: 0.42;
+  transition: opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+}
+.MuiInputBase-input:-ms-input-placeholder {
+  color: currentColor;
+  opacity: 0.42;
+  transition: opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+}
+.MuiInputBase-input::-ms-input-placeholder {
+  color: currentColor;
+  opacity: 0.42;
+  transition: opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+}
+.MuiInputBase-input:focus {
+  outline: 0;
+}
+.MuiInputBase-input:invalid {
+  box-shadow: none;
+}
+.MuiInputBase-input::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+.MuiInputBase-input.Mui-disabled {
+  opacity: 1;
+}
+.MuiInputBase-input:-webkit-autofill {
+  animation-name: mui-auto-fill;
+  animation-duration: 5000s;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input::-webkit-input-placeholder {
+  opacity: 0 !important;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input::-moz-placeholder {
+  opacity: 0 !important;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input:-ms-input-placeholder {
+  opacity: 0 !important;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input::-ms-input-placeholder {
+  opacity: 0 !important;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input:focus::-webkit-input-placeholder {
+  opacity: 0.42;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input:focus::-moz-placeholder {
+  opacity: 0.42;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input:focus:-ms-input-placeholder {
+  opacity: 0.42;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input:focus::-ms-input-placeholder {
+  opacity: 0.42;
+}
+.MuiInputBase-inputMarginDense {
+  padding-top: 3px;
+}
+.MuiInputBase-inputMultiline {
+  height: auto;
+  resize: none;
+  padding: 0;
+}
+.MuiInputBase-inputTypeSearch {
+  -moz-appearance: textfield;
+  -webkit-appearance: textfield;
+}
+
+    &lt;/style&gt;
+    &lt;style
+      data-jss=&quot;&quot;
+      data-meta=&quot;MuiFormControl&quot;
+    &gt;
+      
+.MuiFormControl-root {
+  border: 0;
+  margin: 0;
+  display: inline-flex;
+  padding: 0;
+  position: relative;
+  min-width: 0;
+  flex-direction: column;
+  vertical-align: top;
+}
+.MuiFormControl-marginNormal {
+  margin-top: 16px;
+  margin-bottom: 8px;
+}
+.MuiFormControl-marginDense {
+  margin-top: 8px;
+  margin-bottom: 4px;
+}
+.MuiFormControl-fullWidth {
+  width: 100%;
+}
+
+    &lt;/style&gt;
+    &lt;style
+      data-jss=&quot;&quot;
+      data-meta=&quot;MuiInput&quot;
+    &gt;
+      
+.MuiInput-root {
+  position: relative;
+}
+label + .MuiInput-formControl {
+  margin-top: 16px;
+}
+.MuiInput-colorSecondary.MuiInput-underline:after {
+  border-bottom-color: #f50057;
+}
+.MuiInput-underline:after {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  content: &quot;&quot;;
+  position: absolute;
+  transform: scaleX(0);
+  transition: transform 200ms cubic-bezier(0.0, 0, 0.2, 1) 0ms;
+  border-bottom: 2px solid #3f51b5;
+  pointer-events: none;
+}
+.MuiInput-underline.Mui-focused:after {
+  transform: scaleX(1);
+}
+.MuiInput-underline.Mui-error:after {
+  transform: scaleX(1);
+  border-bottom-color: #f44336;
+}
+.MuiInput-underline:before {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  content: &quot;\00a0&quot;;
+  position: absolute;
+  transition: border-bottom-color 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.42);
+  pointer-events: none;
+}
+.MuiInput-underline:hover:not(.Mui-disabled):before {
+  border-bottom: 2px solid rgba(0, 0, 0, 0.87);
+}
+.MuiInput-underline.Mui-disabled:before {
+  border-bottom-style: dotted;
+}
+@media (hover: none) {
+  .MuiInput-underline:hover:not(.Mui-disabled):before {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.42);
+  }
+}
+
+    &lt;/style&gt;
+    &lt;style
+      data-jss=&quot;&quot;
+      data-meta=&quot;MuiTextField&quot;
+    &gt;
+      
+
+
+    &lt;/style&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;div&gt;
+      &lt;article
+        class=&quot;dashboard_container&quot;
+      &gt;
+        &lt;div
+          class=&quot;dashboard-form&quot;
+        &gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;form-control&quot;
+          &gt;
+            &lt;label
+              class=&quot;text&quot;
+              style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+            &gt;
+              Date
+            &lt;/label&gt;
+            &lt;div
+              class=&quot;MuiFormControl-root MuiTextField-root&quot;
+            &gt;
+              &lt;div
+                class=&quot;MuiInputBase-root MuiInput-root MuiInput-underline MuiInputBase-formControl MuiInput-formControl&quot;
+              &gt;
+                &lt;input
+                  aria-invalid=&quot;false&quot;
+                  class=&quot;MuiInputBase-input MuiInput-input&quot;
+                  id=&quot;date&quot;
+                  type=&quot;date&quot;
+                  value=&quot;2022-02-14&quot;
+                /&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;br /&gt;
+          &lt;h4
+            style=&quot;text-align: left; text-transform: uppercase;&quot;
+          &gt;
+            Food items consumed
+          &lt;/h4&gt;
+          &lt;div
+            style=&quot;display: grid; background: rgb(144, 164, 174);&quot;
+          /&gt;
+          &lt;div
+            class=&quot;error&quot;
+            style=&quot;max-width: undefined; background: rgb(129, 199, 132); color: white;&quot;
+          &gt;
+            &lt;h4
+              style=&quot;text-transform: none;&quot;
+            &gt;
+              There are no items in dietList
+            &lt;/h4&gt;
+          &lt;/div&gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;dashboard-grid&quot;
+          &gt;
+            &lt;div
+              style=&quot;display: grid; grid-template-columns: 1fr 1fr; font-weight: bold;&quot;
+            &gt;
+              &lt;div
+                id=&quot;limit&quot;
+              &gt;
+                Calorie limit: 
+                0
+              &lt;/div&gt;
+              &lt;div
+                id=&quot;total&quot;
+              &gt;
+                Current: 
+                0
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;form
+            class=&quot;dashboard-form&quot;
+          &gt;
+            &lt;br /&gt;
+            &lt;div
+              class=&quot;dashboard-grid&quot;
+            &gt;
+              &lt;div
+                style=&quot;display: grid; grid-template-columns: 1fr 1fr;&quot;
+              &gt;
+                &lt;div
+                  class=&quot;form-control&quot;
+                &gt;
+                  &lt;label
+                    class=&quot;text&quot;
+                    for=&quot;limit&quot;
+                    style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+                  &gt;
+                    Quantity
+                  &lt;/label&gt;
+                  &lt;input
+                    id=&quot;quantity&quot;
+                    min=&quot;1&quot;
+                    name=&quot;quantity&quot;
+                    required=&quot;&quot;
+                    type=&quot;number&quot;
+                    value=&quot;1&quot;
+                  /&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+              &lt;br /&gt;
+            &lt;/div&gt;
+            &lt;br /&gt;
+            &lt;div
+              class=&quot;grid-item&quot;
+            &gt;
+              &lt;button
+                id=&quot;add&quot;
+                style=&quot;margin-top: 10px; padding: 0.5rem 1rem; font-size: 0.9rem; text-transform: uppercase; background: rgb(108, 125, 140); margin-right: 2rem;&quot;
+                type=&quot;button&quot;
+              &gt;
+                Add item
+              &lt;/button&gt;
+              &lt;button
+                id=&quot;submit&quot;
+                style=&quot;margin-top: 10px; padding: 0.5rem 1rem; font-size: 0.9rem; text-transform: uppercase; background: rgb(1, 117, 250);&quot;
+                type=&quot;submit&quot;
+              &gt;
+                Submit
+              &lt;/button&gt;
+            &lt;/div&gt;
+          &lt;/form&gt;
+        &lt;/div&gt;
+      &lt;/article&gt;
+    &lt;/div&gt;
+  &lt;/body&gt;
+&lt;/html&gt;Error: Unable to find an element with the text: /Diet for given date was not found/. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+&lt;body&gt;
+  &lt;div&gt;
+    &lt;article
+      class=&quot;dashboard_container&quot;
+    &gt;
+      &lt;div
+        class=&quot;dashboard-form&quot;
+      &gt;
+        &lt;br /&gt;
+        &lt;div
+          class=&quot;form-control&quot;
+        &gt;
+          &lt;label
+            class=&quot;text&quot;
+            style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+          &gt;
+            Date
+          &lt;/label&gt;
+          &lt;div
+            class=&quot;MuiFormControl-root MuiTextField-root&quot;
+          &gt;
+            &lt;div
+              class=&quot;MuiInputBase-root MuiInput-root MuiInput-underline MuiInputBase-formControl MuiInput-formControl&quot;
+            &gt;
+              &lt;input
+                aria-invalid=&quot;false&quot;
+                class=&quot;MuiInputBase-input MuiInput-input&quot;
+                id=&quot;date&quot;
+                type=&quot;date&quot;
+                value=&quot;2022-02-14&quot;
+              /&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;br /&gt;
+        &lt;h4
+          style=&quot;text-align: left; text-transform: uppercase;&quot;
+        &gt;
+          Food items consumed
+        &lt;/h4&gt;
+        &lt;div
+          style=&quot;display: grid; background: rgb(144, 164, 174);&quot;
+        /&gt;
+        &lt;div
+          class=&quot;error&quot;
+          style=&quot;max-width: undefined; background: rgb(129, 199, 132); color: white;&quot;
+        &gt;
+          &lt;h4
+            style=&quot;text-transform: none;&quot;
+          &gt;
+            There are no items in dietList
+          &lt;/h4&gt;
+        &lt;/div&gt;
+        &lt;br /&gt;
+        &lt;div
+          class=&quot;dashboard-grid&quot;
+        &gt;
+          &lt;div
+            style=&quot;display: grid; grid-template-columns: 1fr 1fr; font-weight: bold;&quot;
+          &gt;
+            &lt;div
+              id=&quot;limit&quot;
+            &gt;
+              Calorie limit: 
+              0
+            &lt;/div&gt;
+            &lt;div
+              id=&quot;total&quot;
+            &gt;
+              Current: 
+              0
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;form
+          class=&quot;dashboard-form&quot;
+        &gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;dashboard-grid&quot;
+          &gt;
+            &lt;div
+              style=&quot;display: grid; grid-template-columns: 1fr 1fr;&quot;
+            &gt;
+              &lt;div
+                class=&quot;form-control&quot;
+              &gt;
+                &lt;label
+                  class=&quot;text&quot;
+                  for=&quot;limit&quot;
+                  style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+                &gt;
+                  Quantity
+                &lt;/label&gt;
+                &lt;input
+                  id=&quot;quantity&quot;
+                  min=&quot;1&quot;
+                  name=&quot;quantity&quot;
+                  required=&quot;&quot;
+                  type=&quot;number&quot;
+                  value=&quot;1&quot;
+                /&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;br /&gt;
+          &lt;/div&gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;grid-item&quot;
+          &gt;
+            &lt;button
+              id=&quot;add&quot;
+              style=&quot;margin-top: 10px; padding: 0.5rem 1rem; font-size: 0.9rem; text-transform: uppercase; background: rgb(108, 125, 140); margin-right: 2rem;&quot;
+              type=&quot;button&quot;
+            &gt;
+              Add item
+            &lt;/button&gt;
+            &lt;button
+              id=&quot;submit&quot;
+              style=&quot;margin-top: 10px; padding: 0.5rem 1rem; font-size: 0.9rem; text-transform: uppercase; background: rgb(1, 117, 250);&quot;
+              type=&quot;submit&quot;
+            &gt;
+              Submit
+            &lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/form&gt;
+      &lt;/div&gt;
+    &lt;/article&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+    at waitForWrapper (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/@testing-library/dom/dist/wait-for.js:173:27)
+    at _callee4$ (/home/hackerearth/Downloads/DietTracker/frontend/main.test.js:179:13)
+    at tryCatch (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/regenerator-runtime/runtime.js:63:40)
+    at Generator.invoke [as _invoke] (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/regenerator-runtime/runtime.js:293:22)
+    at Generator.next (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/regenerator-runtime/runtime.js:118:21)
+    at asyncGeneratorStep (/home/hackerearth/Downloads/DietTracker/frontend/main.test.js:31:103)
+    at _next (/home/hackerearth/Downloads/DietTracker/frontend/main.test.js:33:194)
+    at /home/hackerearth/Downloads/DietTracker/frontend/main.test.js:33:364
+    at new Promise (&lt;anonymous&gt;)
+    at Object.&lt;anonymous&gt; (/home/hackerearth/Downloads/DietTracker/frontend/main.test.js:33:97)
+    at Object.asyncJestTest (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/jest-jasmine2/build/jasmineAsyncInstall.js:106:37)
+    at /home/hackerearth/Downloads/DietTracker/frontend/node_modules/jest-jasmine2/build/queueRunner.js:45:12
+    at new Promise (&lt;anonymous&gt;)
+    at mapper (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/jest-jasmine2/build/queueRunner.js:28:19)
+    at /home/hackerearth/Downloads/DietTracker/frontend/node_modules/jest-jasmine2/build/queueRunner.js:75:41</failure>
+    </testcase>
+    <testcase classname="global tests › Diet tests" name="display current total calories for given date" time="1.036">
+      <failure>TestingLibraryElementError: Unable to find an element with the text: /Diet for given date was not found/. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+&lt;body&gt;
+  &lt;div&gt;
+    &lt;article
+      class=&quot;dashboard_container&quot;
+    &gt;
+      &lt;div
+        class=&quot;dashboard-form&quot;
+      &gt;
+        &lt;br /&gt;
+        &lt;div
+          class=&quot;form-control&quot;
+        &gt;
+          &lt;label
+            class=&quot;text&quot;
+            style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+          &gt;
+            Date
+          &lt;/label&gt;
+          &lt;div
+            class=&quot;MuiFormControl-root MuiTextField-root&quot;
+          &gt;
+            &lt;div
+              class=&quot;MuiInputBase-root MuiInput-root MuiInput-underline MuiInputBase-formControl MuiInput-formControl&quot;
+            &gt;
+              &lt;input
+                aria-invalid=&quot;false&quot;
+                class=&quot;MuiInputBase-input MuiInput-input&quot;
+                id=&quot;date&quot;
+                type=&quot;date&quot;
+                value=&quot;2022-02-14&quot;
+              /&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;br /&gt;
+        &lt;h4
+          style=&quot;text-align: left; text-transform: uppercase;&quot;
+        &gt;
+          Food items consumed
+        &lt;/h4&gt;
+        &lt;div
+          style=&quot;display: grid; background: rgb(144, 164, 174);&quot;
+        /&gt;
+        &lt;div
+          class=&quot;error&quot;
+          style=&quot;max-width: undefined; background: rgb(129, 199, 132); color: white;&quot;
+        &gt;
+          &lt;h4
+            style=&quot;text-transform: none;&quot;
+          &gt;
+            There are no items in dietList
+          &lt;/h4&gt;
+        &lt;/div&gt;
+        &lt;br /&gt;
+        &lt;div
+          class=&quot;dashboard-grid&quot;
+        &gt;
+          &lt;div
+            style=&quot;display: grid; grid-template-columns: 1fr 1fr; font-weight: bold;&quot;
+          &gt;
+            &lt;div
+              id=&quot;limit&quot;
+            &gt;
+              Calorie limit: 
+              0
+            &lt;/div&gt;
+            &lt;div
+              id=&quot;total&quot;
+            &gt;
+              Current: 
+              0
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;form
+          class=&quot;dashboard-form&quot;
+        &gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;dashboard-grid&quot;
+          &gt;
+            &lt;div
+              style=&quot;display: grid; grid-template-columns: 1fr 1fr;&quot;
+            &gt;
+              &lt;div
+                class=&quot;form-control&quot;
+              &gt;
+                &lt;label
+                  class=&quot;text&quot;
+                  for=&quot;limit&quot;
+                  style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+                &gt;
+                  Quantity
+                &lt;/label&gt;
+                &lt;input
+                  id=&quot;quantity&quot;
+                  min=&quot;1&quot;
+                  name=&quot;quantity&quot;
+                  required=&quot;&quot;
+                  type=&quot;number&quot;
+                  value=&quot;1&quot;
+                /&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;br /&gt;
+          &lt;/div&gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;grid-item&quot;
+          &gt;
+            &lt;button
+              id=&quot;add&quot;
+              style=&quot;margin-top: 10px; padding: 0.5rem 1rem; font-size: 0.9rem; text-transform: uppercase; background: rgb(108, 125, 140); margin-right: 2rem;&quot;
+              type=&quot;button&quot;
+            &gt;
+              Add item
+            &lt;/button&gt;
+            &lt;button
+              id=&quot;submit&quot;
+              style=&quot;margin-top: 10px; padding: 0.5rem 1rem; font-size: 0.9rem; text-transform: uppercase; background: rgb(1, 117, 250);&quot;
+              type=&quot;submit&quot;
+            &gt;
+              Submit
+            &lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/form&gt;
+      &lt;/div&gt;
+    &lt;/article&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;style
+      data-jss=&quot;&quot;
+      data-meta=&quot;MuiInputBase&quot;
+    &gt;
+      
+@keyframes mui-auto-fill {}
+@keyframes mui-auto-fill-cancel {}
+.MuiInputBase-root {
+  color: rgba(0, 0, 0, 0.87);
+  cursor: text;
+  display: inline-flex;
+  position: relative;
+  font-size: 1rem;
+  box-sizing: border-box;
+  align-items: center;
+  font-family: &quot;Roboto&quot;, &quot;Helvetica&quot;, &quot;Arial&quot;, sans-serif;
+  font-weight: 400;
+  line-height: 1.1876em;
+  letter-spacing: 0.00938em;
+}
+.MuiInputBase-root.Mui-disabled {
+  color: rgba(0, 0, 0, 0.38);
+  cursor: default;
+}
+.MuiInputBase-multiline {
+  padding: 6px 0 7px;
+}
+.MuiInputBase-multiline.MuiInputBase-marginDense {
+  padding-top: 3px;
+}
+.MuiInputBase-fullWidth {
+  width: 100%;
+}
+.MuiInputBase-input {
+  font: inherit;
+  color: currentColor;
+  width: 100%;
+  border: 0;
+  height: 1.1876em;
+  margin: 0;
+  display: block;
+  padding: 6px 0 7px;
+  min-width: 0;
+  background: none;
+  box-sizing: content-box;
+  animation-name: mui-auto-fill-cancel;
+  letter-spacing: inherit;
+  animation-duration: 10ms;
+  -webkit-tap-highlight-color: transparent;
+}
+.MuiInputBase-input::-webkit-input-placeholder {
+  color: currentColor;
+  opacity: 0.42;
+  transition: opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+}
+.MuiInputBase-input::-moz-placeholder {
+  color: currentColor;
+  opacity: 0.42;
+  transition: opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+}
+.MuiInputBase-input:-ms-input-placeholder {
+  color: currentColor;
+  opacity: 0.42;
+  transition: opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+}
+.MuiInputBase-input::-ms-input-placeholder {
+  color: currentColor;
+  opacity: 0.42;
+  transition: opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+}
+.MuiInputBase-input:focus {
+  outline: 0;
+}
+.MuiInputBase-input:invalid {
+  box-shadow: none;
+}
+.MuiInputBase-input::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+.MuiInputBase-input.Mui-disabled {
+  opacity: 1;
+}
+.MuiInputBase-input:-webkit-autofill {
+  animation-name: mui-auto-fill;
+  animation-duration: 5000s;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input::-webkit-input-placeholder {
+  opacity: 0 !important;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input::-moz-placeholder {
+  opacity: 0 !important;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input:-ms-input-placeholder {
+  opacity: 0 !important;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input::-ms-input-placeholder {
+  opacity: 0 !important;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input:focus::-webkit-input-placeholder {
+  opacity: 0.42;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input:focus::-moz-placeholder {
+  opacity: 0.42;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input:focus:-ms-input-placeholder {
+  opacity: 0.42;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input:focus::-ms-input-placeholder {
+  opacity: 0.42;
+}
+.MuiInputBase-inputMarginDense {
+  padding-top: 3px;
+}
+.MuiInputBase-inputMultiline {
+  height: auto;
+  resize: none;
+  padding: 0;
+}
+.MuiInputBase-inputTypeSearch {
+  -moz-appearance: textfield;
+  -webkit-appearance: textfield;
+}
+
+    &lt;/style&gt;
+    &lt;style
+      data-jss=&quot;&quot;
+      data-meta=&quot;MuiFormControl&quot;
+    &gt;
+      
+.MuiFormControl-root {
+  border: 0;
+  margin: 0;
+  display: inline-flex;
+  padding: 0;
+  position: relative;
+  min-width: 0;
+  flex-direction: column;
+  vertical-align: top;
+}
+.MuiFormControl-marginNormal {
+  margin-top: 16px;
+  margin-bottom: 8px;
+}
+.MuiFormControl-marginDense {
+  margin-top: 8px;
+  margin-bottom: 4px;
+}
+.MuiFormControl-fullWidth {
+  width: 100%;
+}
+
+    &lt;/style&gt;
+    &lt;style
+      data-jss=&quot;&quot;
+      data-meta=&quot;MuiInput&quot;
+    &gt;
+      
+.MuiInput-root {
+  position: relative;
+}
+label + .MuiInput-formControl {
+  margin-top: 16px;
+}
+.MuiInput-colorSecondary.MuiInput-underline:after {
+  border-bottom-color: #f50057;
+}
+.MuiInput-underline:after {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  content: &quot;&quot;;
+  position: absolute;
+  transform: scaleX(0);
+  transition: transform 200ms cubic-bezier(0.0, 0, 0.2, 1) 0ms;
+  border-bottom: 2px solid #3f51b5;
+  pointer-events: none;
+}
+.MuiInput-underline.Mui-focused:after {
+  transform: scaleX(1);
+}
+.MuiInput-underline.Mui-error:after {
+  transform: scaleX(1);
+  border-bottom-color: #f44336;
+}
+.MuiInput-underline:before {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  content: &quot;\00a0&quot;;
+  position: absolute;
+  transition: border-bottom-color 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.42);
+  pointer-events: none;
+}
+.MuiInput-underline:hover:not(.Mui-disabled):before {
+  border-bottom: 2px solid rgba(0, 0, 0, 0.87);
+}
+.MuiInput-underline.Mui-disabled:before {
+  border-bottom-style: dotted;
+}
+@media (hover: none) {
+  .MuiInput-underline:hover:not(.Mui-disabled):before {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.42);
+  }
+}
+
+    &lt;/style&gt;
+    &lt;style
+      data-jss=&quot;&quot;
+      data-meta=&quot;MuiTextField&quot;
+    &gt;
+      
+
+
+    &lt;/style&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;div&gt;
+      &lt;article
+        class=&quot;dashboard_container&quot;
+      &gt;
+        &lt;div
+          class=&quot;dashboard-form&quot;
+        &gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;form-control&quot;
+          &gt;
+            &lt;label
+              class=&quot;text&quot;
+              style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+            &gt;
+              Date
+            &lt;/label&gt;
+            &lt;div
+              class=&quot;MuiFormControl-root MuiTextField-root&quot;
+            &gt;
+              &lt;div
+                class=&quot;MuiInputBase-root MuiInput-root MuiInput-underline MuiInputBase-formControl MuiInput-formControl&quot;
+              &gt;
+                &lt;input
+                  aria-invalid=&quot;false&quot;
+                  class=&quot;MuiInputBase-input MuiInput-input&quot;
+                  id=&quot;date&quot;
+                  type=&quot;date&quot;
+                  value=&quot;2022-02-14&quot;
+                /&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;br /&gt;
+          &lt;h4
+            style=&quot;text-align: left; text-transform: uppercase;&quot;
+          &gt;
+            Food items consumed
+          &lt;/h4&gt;
+          &lt;div
+            style=&quot;display: grid; background: rgb(144, 164, 174);&quot;
+          /&gt;
+          &lt;div
+            class=&quot;error&quot;
+            style=&quot;max-width: undefined; background: rgb(129, 199, 132); color: white;&quot;
+          &gt;
+            &lt;h4
+              style=&quot;text-transform: none;&quot;
+            &gt;
+              There are no items in dietList
+            &lt;/h4&gt;
+          &lt;/div&gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;dashboard-grid&quot;
+          &gt;
+            &lt;div
+              style=&quot;display: grid; grid-template-columns: 1fr 1fr; font-weight: bold;&quot;
+            &gt;
+              &lt;div
+                id=&quot;limit&quot;
+              &gt;
+                Calorie limit: 
+                0
+              &lt;/div&gt;
+              &lt;div
+                id=&quot;total&quot;
+              &gt;
+                Current: 
+                0
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;form
+            class=&quot;dashboard-form&quot;
+          &gt;
+            &lt;br /&gt;
+            &lt;div
+              class=&quot;dashboard-grid&quot;
+            &gt;
+              &lt;div
+                style=&quot;display: grid; grid-template-columns: 1fr 1fr;&quot;
+              &gt;
+                &lt;div
+                  class=&quot;form-control&quot;
+                &gt;
+                  &lt;label
+                    class=&quot;text&quot;
+                    for=&quot;limit&quot;
+                    style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+                  &gt;
+                    Quantity
+                  &lt;/label&gt;
+                  &lt;input
+                    id=&quot;quantity&quot;
+                    min=&quot;1&quot;
+                    name=&quot;quantity&quot;
+                    required=&quot;&quot;
+                    type=&quot;number&quot;
+                    value=&quot;1&quot;
+                  /&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+              &lt;br /&gt;
+            &lt;/div&gt;
+            &lt;br /&gt;
+            &lt;div
+              class=&quot;grid-item&quot;
+            &gt;
+              &lt;button
+                id=&quot;add&quot;
+                style=&quot;margin-top: 10px; padding: 0.5rem 1rem; font-size: 0.9rem; text-transform: uppercase; background: rgb(108, 125, 140); margin-right: 2rem;&quot;
+                type=&quot;button&quot;
+              &gt;
+                Add item
+              &lt;/button&gt;
+              &lt;button
+                id=&quot;submit&quot;
+                style=&quot;margin-top: 10px; padding: 0.5rem 1rem; font-size: 0.9rem; text-transform: uppercase; background: rgb(1, 117, 250);&quot;
+                type=&quot;submit&quot;
+              &gt;
+                Submit
+              &lt;/button&gt;
+            &lt;/div&gt;
+          &lt;/form&gt;
+        &lt;/div&gt;
+      &lt;/article&gt;
+    &lt;/div&gt;
+  &lt;/body&gt;
+&lt;/html&gt;Error: Unable to find an element with the text: /Diet for given date was not found/. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+&lt;body&gt;
+  &lt;div&gt;
+    &lt;article
+      class=&quot;dashboard_container&quot;
+    &gt;
+      &lt;div
+        class=&quot;dashboard-form&quot;
+      &gt;
+        &lt;br /&gt;
+        &lt;div
+          class=&quot;form-control&quot;
+        &gt;
+          &lt;label
+            class=&quot;text&quot;
+            style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+          &gt;
+            Date
+          &lt;/label&gt;
+          &lt;div
+            class=&quot;MuiFormControl-root MuiTextField-root&quot;
+          &gt;
+            &lt;div
+              class=&quot;MuiInputBase-root MuiInput-root MuiInput-underline MuiInputBase-formControl MuiInput-formControl&quot;
+            &gt;
+              &lt;input
+                aria-invalid=&quot;false&quot;
+                class=&quot;MuiInputBase-input MuiInput-input&quot;
+                id=&quot;date&quot;
+                type=&quot;date&quot;
+                value=&quot;2022-02-14&quot;
+              /&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;br /&gt;
+        &lt;h4
+          style=&quot;text-align: left; text-transform: uppercase;&quot;
+        &gt;
+          Food items consumed
+        &lt;/h4&gt;
+        &lt;div
+          style=&quot;display: grid; background: rgb(144, 164, 174);&quot;
+        /&gt;
+        &lt;div
+          class=&quot;error&quot;
+          style=&quot;max-width: undefined; background: rgb(129, 199, 132); color: white;&quot;
+        &gt;
+          &lt;h4
+            style=&quot;text-transform: none;&quot;
+          &gt;
+            There are no items in dietList
+          &lt;/h4&gt;
+        &lt;/div&gt;
+        &lt;br /&gt;
+        &lt;div
+          class=&quot;dashboard-grid&quot;
+        &gt;
+          &lt;div
+            style=&quot;display: grid; grid-template-columns: 1fr 1fr; font-weight: bold;&quot;
+          &gt;
+            &lt;div
+              id=&quot;limit&quot;
+            &gt;
+              Calorie limit: 
+              0
+            &lt;/div&gt;
+            &lt;div
+              id=&quot;total&quot;
+            &gt;
+              Current: 
+              0
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;form
+          class=&quot;dashboard-form&quot;
+        &gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;dashboard-grid&quot;
+          &gt;
+            &lt;div
+              style=&quot;display: grid; grid-template-columns: 1fr 1fr;&quot;
+            &gt;
+              &lt;div
+                class=&quot;form-control&quot;
+              &gt;
+                &lt;label
+                  class=&quot;text&quot;
+                  for=&quot;limit&quot;
+                  style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+                &gt;
+                  Quantity
+                &lt;/label&gt;
+                &lt;input
+                  id=&quot;quantity&quot;
+                  min=&quot;1&quot;
+                  name=&quot;quantity&quot;
+                  required=&quot;&quot;
+                  type=&quot;number&quot;
+                  value=&quot;1&quot;
+                /&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;br /&gt;
+          &lt;/div&gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;grid-item&quot;
+          &gt;
+            &lt;button
+              id=&quot;add&quot;
+              style=&quot;margin-top: 10px; padding: 0.5rem 1rem; font-size: 0.9rem; text-transform: uppercase; background: rgb(108, 125, 140); margin-right: 2rem;&quot;
+              type=&quot;button&quot;
+            &gt;
+              Add item
+            &lt;/button&gt;
+            &lt;button
+              id=&quot;submit&quot;
+              style=&quot;margin-top: 10px; padding: 0.5rem 1rem; font-size: 0.9rem; text-transform: uppercase; background: rgb(1, 117, 250);&quot;
+              type=&quot;submit&quot;
+            &gt;
+              Submit
+            &lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/form&gt;
+      &lt;/div&gt;
+    &lt;/article&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+    at waitForWrapper (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/@testing-library/dom/dist/wait-for.js:173:27)
+    at _callee5$ (/home/hackerearth/Downloads/DietTracker/frontend/main.test.js:238:13)
+    at tryCatch (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/regenerator-runtime/runtime.js:63:40)
+    at Generator.invoke [as _invoke] (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/regenerator-runtime/runtime.js:293:22)
+    at Generator.next (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/regenerator-runtime/runtime.js:118:21)
+    at asyncGeneratorStep (/home/hackerearth/Downloads/DietTracker/frontend/main.test.js:31:103)
+    at _next (/home/hackerearth/Downloads/DietTracker/frontend/main.test.js:33:194)
+    at /home/hackerearth/Downloads/DietTracker/frontend/main.test.js:33:364
+    at new Promise (&lt;anonymous&gt;)
+    at Object.&lt;anonymous&gt; (/home/hackerearth/Downloads/DietTracker/frontend/main.test.js:33:97)
+    at Object.asyncJestTest (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/jest-jasmine2/build/jasmineAsyncInstall.js:106:37)
+    at /home/hackerearth/Downloads/DietTracker/frontend/node_modules/jest-jasmine2/build/queueRunner.js:45:12
+    at new Promise (&lt;anonymous&gt;)
+    at mapper (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/jest-jasmine2/build/queueRunner.js:28:19)
+    at /home/hackerearth/Downloads/DietTracker/frontend/node_modules/jest-jasmine2/build/queueRunner.js:75:41</failure>
+    </testcase>
+    <testcase classname="global tests › Diet tests" name="get list of food items from drop down" time="1.022">
+      <failure>TestingLibraryElementError: Unable to find an element with the text: /Diet for given date was not found/. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+&lt;body&gt;
+  &lt;div&gt;
+    &lt;article
+      class=&quot;dashboard_container&quot;
+    &gt;
+      &lt;div
+        class=&quot;dashboard-form&quot;
+      &gt;
+        &lt;br /&gt;
+        &lt;div
+          class=&quot;form-control&quot;
+        &gt;
+          &lt;label
+            class=&quot;text&quot;
+            style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+          &gt;
+            Date
+          &lt;/label&gt;
+          &lt;div
+            class=&quot;MuiFormControl-root MuiTextField-root&quot;
+          &gt;
+            &lt;div
+              class=&quot;MuiInputBase-root MuiInput-root MuiInput-underline MuiInputBase-formControl MuiInput-formControl&quot;
+            &gt;
+              &lt;input
+                aria-invalid=&quot;false&quot;
+                class=&quot;MuiInputBase-input MuiInput-input&quot;
+                id=&quot;date&quot;
+                type=&quot;date&quot;
+                value=&quot;2022-02-14&quot;
+              /&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;br /&gt;
+        &lt;h4
+          style=&quot;text-align: left; text-transform: uppercase;&quot;
+        &gt;
+          Food items consumed
+        &lt;/h4&gt;
+        &lt;div
+          style=&quot;display: grid; background: rgb(144, 164, 174);&quot;
+        /&gt;
+        &lt;div
+          class=&quot;error&quot;
+          style=&quot;max-width: undefined; background: rgb(129, 199, 132); color: white;&quot;
+        &gt;
+          &lt;h4
+            style=&quot;text-transform: none;&quot;
+          &gt;
+            There are no items in dietList
+          &lt;/h4&gt;
+        &lt;/div&gt;
+        &lt;br /&gt;
+        &lt;div
+          class=&quot;dashboard-grid&quot;
+        &gt;
+          &lt;div
+            style=&quot;display: grid; grid-template-columns: 1fr 1fr; font-weight: bold;&quot;
+          &gt;
+            &lt;div
+              id=&quot;limit&quot;
+            &gt;
+              Calorie limit: 
+              0
+            &lt;/div&gt;
+            &lt;div
+              id=&quot;total&quot;
+            &gt;
+              Current: 
+              0
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;form
+          class=&quot;dashboard-form&quot;
+        &gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;dashboard-grid&quot;
+          &gt;
+            &lt;div
+              style=&quot;display: grid; grid-template-columns: 1fr 1fr;&quot;
+            &gt;
+              &lt;div
+                class=&quot;form-control&quot;
+              &gt;
+                &lt;label
+                  class=&quot;text&quot;
+                  for=&quot;limit&quot;
+                  style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+                &gt;
+                  Quantity
+                &lt;/label&gt;
+                &lt;input
+                  id=&quot;quantity&quot;
+                  min=&quot;1&quot;
+                  name=&quot;quantity&quot;
+                  required=&quot;&quot;
+                  type=&quot;number&quot;
+                  value=&quot;1&quot;
+                /&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;br /&gt;
+          &lt;/div&gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;grid-item&quot;
+          &gt;
+            &lt;button
+              id=&quot;add&quot;
+              style=&quot;margin-top: 10px; padding: 0.5rem 1rem; font-size: 0.9rem; text-transform: uppercase; background: rgb(108, 125, 140); margin-right: 2rem;&quot;
+              type=&quot;button&quot;
+            &gt;
+              Add item
+            &lt;/button&gt;
+            &lt;button
+              id=&quot;submit&quot;
+              style=&quot;margin-top: 10px; padding: 0.5rem 1rem; font-size: 0.9rem; text-transform: uppercase; background: rgb(1, 117, 250);&quot;
+              type=&quot;submit&quot;
+            &gt;
+              Submit
+            &lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/form&gt;
+      &lt;/div&gt;
+    &lt;/article&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;style
+      data-jss=&quot;&quot;
+      data-meta=&quot;MuiInputBase&quot;
+    &gt;
+      
+@keyframes mui-auto-fill {}
+@keyframes mui-auto-fill-cancel {}
+.MuiInputBase-root {
+  color: rgba(0, 0, 0, 0.87);
+  cursor: text;
+  display: inline-flex;
+  position: relative;
+  font-size: 1rem;
+  box-sizing: border-box;
+  align-items: center;
+  font-family: &quot;Roboto&quot;, &quot;Helvetica&quot;, &quot;Arial&quot;, sans-serif;
+  font-weight: 400;
+  line-height: 1.1876em;
+  letter-spacing: 0.00938em;
+}
+.MuiInputBase-root.Mui-disabled {
+  color: rgba(0, 0, 0, 0.38);
+  cursor: default;
+}
+.MuiInputBase-multiline {
+  padding: 6px 0 7px;
+}
+.MuiInputBase-multiline.MuiInputBase-marginDense {
+  padding-top: 3px;
+}
+.MuiInputBase-fullWidth {
+  width: 100%;
+}
+.MuiInputBase-input {
+  font: inherit;
+  color: currentColor;
+  width: 100%;
+  border: 0;
+  height: 1.1876em;
+  margin: 0;
+  display: block;
+  padding: 6px 0 7px;
+  min-width: 0;
+  background: none;
+  box-sizing: content-box;
+  animation-name: mui-auto-fill-cancel;
+  letter-spacing: inherit;
+  animation-duration: 10ms;
+  -webkit-tap-highlight-color: transparent;
+}
+.MuiInputBase-input::-webkit-input-placeholder {
+  color: currentColor;
+  opacity: 0.42;
+  transition: opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+}
+.MuiInputBase-input::-moz-placeholder {
+  color: currentColor;
+  opacity: 0.42;
+  transition: opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+}
+.MuiInputBase-input:-ms-input-placeholder {
+  color: currentColor;
+  opacity: 0.42;
+  transition: opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+}
+.MuiInputBase-input::-ms-input-placeholder {
+  color: currentColor;
+  opacity: 0.42;
+  transition: opacity 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+}
+.MuiInputBase-input:focus {
+  outline: 0;
+}
+.MuiInputBase-input:invalid {
+  box-shadow: none;
+}
+.MuiInputBase-input::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+.MuiInputBase-input.Mui-disabled {
+  opacity: 1;
+}
+.MuiInputBase-input:-webkit-autofill {
+  animation-name: mui-auto-fill;
+  animation-duration: 5000s;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input::-webkit-input-placeholder {
+  opacity: 0 !important;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input::-moz-placeholder {
+  opacity: 0 !important;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input:-ms-input-placeholder {
+  opacity: 0 !important;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input::-ms-input-placeholder {
+  opacity: 0 !important;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input:focus::-webkit-input-placeholder {
+  opacity: 0.42;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input:focus::-moz-placeholder {
+  opacity: 0.42;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input:focus:-ms-input-placeholder {
+  opacity: 0.42;
+}
+label[data-shrink=false] + .MuiInputBase-formControl .MuiInputBase-input:focus::-ms-input-placeholder {
+  opacity: 0.42;
+}
+.MuiInputBase-inputMarginDense {
+  padding-top: 3px;
+}
+.MuiInputBase-inputMultiline {
+  height: auto;
+  resize: none;
+  padding: 0;
+}
+.MuiInputBase-inputTypeSearch {
+  -moz-appearance: textfield;
+  -webkit-appearance: textfield;
+}
+
+    &lt;/style&gt;
+    &lt;style
+      data-jss=&quot;&quot;
+      data-meta=&quot;MuiFormControl&quot;
+    &gt;
+      
+.MuiFormControl-root {
+  border: 0;
+  margin: 0;
+  display: inline-flex;
+  padding: 0;
+  position: relative;
+  min-width: 0;
+  flex-direction: column;
+  vertical-align: top;
+}
+.MuiFormControl-marginNormal {
+  margin-top: 16px;
+  margin-bottom: 8px;
+}
+.MuiFormControl-marginDense {
+  margin-top: 8px;
+  margin-bottom: 4px;
+}
+.MuiFormControl-fullWidth {
+  width: 100%;
+}
+
+    &lt;/style&gt;
+    &lt;style
+      data-jss=&quot;&quot;
+      data-meta=&quot;MuiInput&quot;
+    &gt;
+      
+.MuiInput-root {
+  position: relative;
+}
+label + .MuiInput-formControl {
+  margin-top: 16px;
+}
+.MuiInput-colorSecondary.MuiInput-underline:after {
+  border-bottom-color: #f50057;
+}
+.MuiInput-underline:after {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  content: &quot;&quot;;
+  position: absolute;
+  transform: scaleX(0);
+  transition: transform 200ms cubic-bezier(0.0, 0, 0.2, 1) 0ms;
+  border-bottom: 2px solid #3f51b5;
+  pointer-events: none;
+}
+.MuiInput-underline.Mui-focused:after {
+  transform: scaleX(1);
+}
+.MuiInput-underline.Mui-error:after {
+  transform: scaleX(1);
+  border-bottom-color: #f44336;
+}
+.MuiInput-underline:before {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  content: &quot;\00a0&quot;;
+  position: absolute;
+  transition: border-bottom-color 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.42);
+  pointer-events: none;
+}
+.MuiInput-underline:hover:not(.Mui-disabled):before {
+  border-bottom: 2px solid rgba(0, 0, 0, 0.87);
+}
+.MuiInput-underline.Mui-disabled:before {
+  border-bottom-style: dotted;
+}
+@media (hover: none) {
+  .MuiInput-underline:hover:not(.Mui-disabled):before {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.42);
+  }
+}
+
+    &lt;/style&gt;
+    &lt;style
+      data-jss=&quot;&quot;
+      data-meta=&quot;MuiTextField&quot;
+    &gt;
+      
+
+
+    &lt;/style&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;div&gt;
+      &lt;article
+        class=&quot;dashboard_container&quot;
+      &gt;
+        &lt;div
+          class=&quot;dashboard-form&quot;
+        &gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;form-control&quot;
+          &gt;
+            &lt;label
+              class=&quot;text&quot;
+              style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+            &gt;
+              Date
+            &lt;/label&gt;
+            &lt;div
+              class=&quot;MuiFormControl-root MuiTextField-root&quot;
+            &gt;
+              &lt;div
+                class=&quot;MuiInputBase-root MuiInput-root MuiInput-underline MuiInputBase-formControl MuiInput-formControl&quot;
+              &gt;
+                &lt;input
+                  aria-invalid=&quot;false&quot;
+                  class=&quot;MuiInputBase-input MuiInput-input&quot;
+                  id=&quot;date&quot;
+                  type=&quot;date&quot;
+                  value=&quot;2022-02-14&quot;
+                /&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;br /&gt;
+          &lt;h4
+            style=&quot;text-align: left; text-transform: uppercase;&quot;
+          &gt;
+            Food items consumed
+          &lt;/h4&gt;
+          &lt;div
+            style=&quot;display: grid; background: rgb(144, 164, 174);&quot;
+          /&gt;
+          &lt;div
+            class=&quot;error&quot;
+            style=&quot;max-width: undefined; background: rgb(129, 199, 132); color: white;&quot;
+          &gt;
+            &lt;h4
+              style=&quot;text-transform: none;&quot;
+            &gt;
+              There are no items in dietList
+            &lt;/h4&gt;
+          &lt;/div&gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;dashboard-grid&quot;
+          &gt;
+            &lt;div
+              style=&quot;display: grid; grid-template-columns: 1fr 1fr; font-weight: bold;&quot;
+            &gt;
+              &lt;div
+                id=&quot;limit&quot;
+              &gt;
+                Calorie limit: 
+                0
+              &lt;/div&gt;
+              &lt;div
+                id=&quot;total&quot;
+              &gt;
+                Current: 
+                0
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;form
+            class=&quot;dashboard-form&quot;
+          &gt;
+            &lt;br /&gt;
+            &lt;div
+              class=&quot;dashboard-grid&quot;
+            &gt;
+              &lt;div
+                style=&quot;display: grid; grid-template-columns: 1fr 1fr;&quot;
+              &gt;
+                &lt;div
+                  class=&quot;form-control&quot;
+                &gt;
+                  &lt;label
+                    class=&quot;text&quot;
+                    for=&quot;limit&quot;
+                    style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+                  &gt;
+                    Quantity
+                  &lt;/label&gt;
+                  &lt;input
+                    id=&quot;quantity&quot;
+                    min=&quot;1&quot;
+                    name=&quot;quantity&quot;
+                    required=&quot;&quot;
+                    type=&quot;number&quot;
+                    value=&quot;1&quot;
+                  /&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+              &lt;br /&gt;
+            &lt;/div&gt;
+            &lt;br /&gt;
+            &lt;div
+              class=&quot;grid-item&quot;
+            &gt;
+              &lt;button
+                id=&quot;add&quot;
+                style=&quot;margin-top: 10px; padding: 0.5rem 1rem; font-size: 0.9rem; text-transform: uppercase; background: rgb(108, 125, 140); margin-right: 2rem;&quot;
+                type=&quot;button&quot;
+              &gt;
+                Add item
+              &lt;/button&gt;
+              &lt;button
+                id=&quot;submit&quot;
+                style=&quot;margin-top: 10px; padding: 0.5rem 1rem; font-size: 0.9rem; text-transform: uppercase; background: rgb(1, 117, 250);&quot;
+                type=&quot;submit&quot;
+              &gt;
+                Submit
+              &lt;/button&gt;
+            &lt;/div&gt;
+          &lt;/form&gt;
+        &lt;/div&gt;
+      &lt;/article&gt;
+    &lt;/div&gt;
+  &lt;/body&gt;
+&lt;/html&gt;Error: Unable to find an element with the text: /Diet for given date was not found/. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+&lt;body&gt;
+  &lt;div&gt;
+    &lt;article
+      class=&quot;dashboard_container&quot;
+    &gt;
+      &lt;div
+        class=&quot;dashboard-form&quot;
+      &gt;
+        &lt;br /&gt;
+        &lt;div
+          class=&quot;form-control&quot;
+        &gt;
+          &lt;label
+            class=&quot;text&quot;
+            style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+          &gt;
+            Date
+          &lt;/label&gt;
+          &lt;div
+            class=&quot;MuiFormControl-root MuiTextField-root&quot;
+          &gt;
+            &lt;div
+              class=&quot;MuiInputBase-root MuiInput-root MuiInput-underline MuiInputBase-formControl MuiInput-formControl&quot;
+            &gt;
+              &lt;input
+                aria-invalid=&quot;false&quot;
+                class=&quot;MuiInputBase-input MuiInput-input&quot;
+                id=&quot;date&quot;
+                type=&quot;date&quot;
+                value=&quot;2022-02-14&quot;
+              /&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;br /&gt;
+        &lt;h4
+          style=&quot;text-align: left; text-transform: uppercase;&quot;
+        &gt;
+          Food items consumed
+        &lt;/h4&gt;
+        &lt;div
+          style=&quot;display: grid; background: rgb(144, 164, 174);&quot;
+        /&gt;
+        &lt;div
+          class=&quot;error&quot;
+          style=&quot;max-width: undefined; background: rgb(129, 199, 132); color: white;&quot;
+        &gt;
+          &lt;h4
+            style=&quot;text-transform: none;&quot;
+          &gt;
+            There are no items in dietList
+          &lt;/h4&gt;
+        &lt;/div&gt;
+        &lt;br /&gt;
+        &lt;div
+          class=&quot;dashboard-grid&quot;
+        &gt;
+          &lt;div
+            style=&quot;display: grid; grid-template-columns: 1fr 1fr; font-weight: bold;&quot;
+          &gt;
+            &lt;div
+              id=&quot;limit&quot;
+            &gt;
+              Calorie limit: 
+              0
+            &lt;/div&gt;
+            &lt;div
+              id=&quot;total&quot;
+            &gt;
+              Current: 
+              0
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;form
+          class=&quot;dashboard-form&quot;
+        &gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;dashboard-grid&quot;
+          &gt;
+            &lt;div
+              style=&quot;display: grid; grid-template-columns: 1fr 1fr;&quot;
+            &gt;
+              &lt;div
+                class=&quot;form-control&quot;
+              &gt;
+                &lt;label
+                  class=&quot;text&quot;
+                  for=&quot;limit&quot;
+                  style=&quot;text-align: left; margin-left: 0.5rem;&quot;
+                &gt;
+                  Quantity
+                &lt;/label&gt;
+                &lt;input
+                  id=&quot;quantity&quot;
+                  min=&quot;1&quot;
+                  name=&quot;quantity&quot;
+                  required=&quot;&quot;
+                  type=&quot;number&quot;
+                  value=&quot;1&quot;
+                /&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;br /&gt;
+          &lt;/div&gt;
+          &lt;br /&gt;
+          &lt;div
+            class=&quot;grid-item&quot;
+          &gt;
+            &lt;button
+              id=&quot;add&quot;
+              style=&quot;margin-top: 10px; padding: 0.5rem 1rem; font-size: 0.9rem; text-transform: uppercase; background: rgb(108, 125, 140); margin-right: 2rem;&quot;
+              type=&quot;button&quot;
+            &gt;
+              Add item
+            &lt;/button&gt;
+            &lt;button
+              id=&quot;submit&quot;
+              style=&quot;margin-top: 10px; padding: 0.5rem 1rem; font-size: 0.9rem; text-transform: uppercase; background: rgb(1, 117, 250);&quot;
+              type=&quot;submit&quot;
+            &gt;
+              Submit
+            &lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/form&gt;
+      &lt;/div&gt;
+    &lt;/article&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+    at waitForWrapper (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/@testing-library/dom/dist/wait-for.js:173:27)
+    at _callee6$ (/home/hackerearth/Downloads/DietTracker/frontend/main.test.js:285:13)
+    at tryCatch (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/regenerator-runtime/runtime.js:63:40)
+    at Generator.invoke [as _invoke] (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/regenerator-runtime/runtime.js:293:22)
+    at Generator.next (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/regenerator-runtime/runtime.js:118:21)
+    at asyncGeneratorStep (/home/hackerearth/Downloads/DietTracker/frontend/main.test.js:31:103)
+    at _next (/home/hackerearth/Downloads/DietTracker/frontend/main.test.js:33:194)
+    at /home/hackerearth/Downloads/DietTracker/frontend/main.test.js:33:364
+    at new Promise (&lt;anonymous&gt;)
+    at Object.&lt;anonymous&gt; (/home/hackerearth/Downloads/DietTracker/frontend/main.test.js:33:97)
+    at Object.asyncJestTest (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/jest-jasmine2/build/jasmineAsyncInstall.js:106:37)
+    at /home/hackerearth/Downloads/DietTracker/frontend/node_modules/jest-jasmine2/build/queueRunner.js:45:12
+    at new Promise (&lt;anonymous&gt;)
+    at mapper (/home/hackerearth/Downloads/DietTracker/frontend/node_modules/jest-jasmine2/build/queueRunner.js:28:19)
+    at /home/hackerearth/Downloads/DietTracker/frontend/node_modules/jest-jasmine2/build/queueRunner.js:75:41</failure>
+    </testcase>
+  </testsuite>
+</testsuites>

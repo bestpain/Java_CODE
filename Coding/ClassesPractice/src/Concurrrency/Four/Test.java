@@ -1,0 +1,51 @@
+package Concurrrency.Four;
+
+import java.util.concurrent.TimeUnit;
+
+public class Test {
+    public static void main(String[] args) {
+        StopWatch greenWatch = new StopWatch(TimeUnit.SECONDS);
+        StopWatch purpleWatch = new StopWatch(TimeUnit.SECONDS);
+        StopWatch redWatch = new StopWatch(TimeUnit.SECONDS);
+
+        Thread green = new Thread(greenWatch::countDown,ThreadColor.ANSI_GREEN.name());
+        Thread purple = new Thread(purpleWatch::countDown,ThreadColor.ANSI_PURPLE.name());
+        Thread red = new Thread(redWatch::countDown,ThreadColor.ANSI_RED.name());
+
+        green.start();
+        purple.start();
+        red.start();
+    }
+}
+
+class StopWatch {
+    private TimeUnit timeUnit;
+
+    public StopWatch(TimeUnit timeUnit) {
+        this.timeUnit = timeUnit;
+    }
+
+    private int i;
+    public void countDown() {
+        countDown(5);
+    }
+
+    public void countDown(int unitCount) {
+        String threadName = Thread.currentThread().getName();
+        ThreadColor threadColor = ThreadColor.ANSI_RESET;
+        try {
+            threadColor = ThreadColor.valueOf(threadName);
+        } catch (IllegalArgumentException e) {
+//            e.printStackTrace();
+        }
+        String color = threadColor.color();
+        for (int i = unitCount; i > 0; i--) {
+            try {
+                timeUnit.sleep(1);
+            } catch (InterruptedException e) {
+                e.printStackTrace();
+            }
+            System.out.printf("%s%s Thread : i =%d%n", color, threadName, i);
+        }
+    }
+}

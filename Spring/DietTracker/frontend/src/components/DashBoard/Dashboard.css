@@ -1,0 +1,206 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Lato', sans-serif;
+}
+.inline-block{
+  display: grid;
+  grid-template-columns: 30px 1fr;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.dashboard_container
+{
+  color: black;
+  text-align: center;
+  margin-top: 5rem;
+  margin-bottom: 2rem;
+  border-radius: var(--radius);
+}
+.dashboard-form {
+  background: var(--clr-white);
+  max-width: 700px;
+  margin: 0 auto;
+  margin-bottom: 4rem;
+  padding: 1rem 2rem;
+  border-radius: 0.40rem;
+}
+
+.dashboard-form input {
+  background: var(--clr-grey-10);
+  border-color: transparent;
+  border-radius: var(--radius);
+  padding: 0.50rem 0.5rem;
+  margin: 0px;
+}
+.dashboard-dropdown{
+  background: var(--clr-grey-10);
+  border-color: transparent;
+  border-radius: var(--radius);
+  padding: 0.50rem 0.5rem;
+}
+.dashboard-form form-control {
+  margin: 0.5rem 0;
+  display: grid;
+  grid-template-columns: 10px 1fr;
+  align-items: center;
+}
+.dashboard-form button {
+  display: inline-block;
+  background: var(--clr-black);
+  color: var(--clr-white);
+  border-color: transparent;
+  margin-top: 1rem;
+  letter-spacing: var(--spacing);
+  padding: 0.15rem 0.25rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+.dashboard-form-span
+{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.dashboard-form-text {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  font-size: 14px;
+  list-style: none;
+}
+.dashboard-form-text-secondary {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  font-size: 12px;
+  color: #000;
+  font-weight: bold;
+  text-transform: uppercase;
+  list-style: none;
+}
+.journey-split
+{
+  display: grid;
+  grid-template-columns: 5.5fr 0.2fr 1fr;
+}
+.grid-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.larger_grid
+{
+  max-width: 923px;
+  display: grid;
+  grid-template-columns: repeat(6,1fr) 23px;
+  grid-template-rows: auto;
+  border-radius: 0.40rem;
+  text-align: center;
+  margin: 0 auto;
+  margin-top: 10px;
+}
+.vehicle_data_section
+{
+  grid-column-start: 1;
+  grid-column-end: 7;
+}
+.vehicle_remove_section
+{
+  grid-column-start: 7;
+  grid-column-end: 8;
+  text-align: start;
+
+}
+.vehicle_details_grid
+{
+  max-width: 900px;
+  font-size: large;
+  display: grid;
+  grid-template-columns: repeat(6,1fr);
+  grid-template-rows:auto;
+  background: var(--clr-white);
+  border-radius: 0.40rem;
+  padding: 2rem 2rem;
+  text-align: center;
+  margin: 0 auto;
+  margin-top: 10px;
+}
+
+.journey_details_grid
+{
+  max-width: 900px;
+  font-size: large;
+  display: grid;
+  grid-template-columns: repeat(6,1fr);
+  grid-template-rows:auto;
+  background: var(--clr-white);
+  padding: 2rem 2rem;
+  border-radius: 0.40rem;
+  text-align: center;
+  margin: 0 auto;
+  margin-top: 10px;
+}
+.journey_expanded_grid_parent
+{
+  max-width: 900px;
+  font-size: large;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  grid-template-rows:auto;
+  padding-top: 1rem;
+  border-radius: 0.40rem;
+  text-align: center;
+  margin: 0 auto;
+  gap: 1rem;
+}
+.journey_expanded_grid{
+  font-size: large;
+  display: grid;
+  grid-template-columns: auto;
+  grid-template-rows:repeat(2,1fr);
+  background: var(--clr-white);
+  padding: 1rem 2rem;
+  border-radius: 0.40rem;
+  text-align: start;
+}
+.journey_details_heading_grid
+{
+  max-width: 900px;
+  font-size: large;
+  display: grid;
+  grid-template-columns: repeat(6,1fr);
+  grid-template-rows:auto;
+  padding: 2rem 2rem;
+  border-radius: 0.40rem;
+  text-align: center;
+  margin: 0 auto;
+  margin-top: 10px;
+}
+
+.secondary_heading {
+  margin-top: 1.8rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.8em;
+  font-weight: bolder
+}
+.vehicle_details_heading_grid
+{
+  max-width: 923px;
+  font-size: large;
+  display: grid;
+  grid-template-columns: repeat(6,1fr) 23px;
+  grid-template-rows:auto;
+  padding: 2rem 2rem;
+  border-radius: 0.40rem;
+  text-align: center;
+  margin: 0 auto;
+  margin-top: 10px;
+}
+

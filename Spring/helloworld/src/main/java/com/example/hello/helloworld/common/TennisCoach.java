@@ -1,0 +1,11 @@
+package com.example.hello.helloworld.common;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class TennisCoach implements Coach {
+    @Override
+    public String getDailyWorkout() {
+        return "Practice Tennis for 15 mins.";
+    }
+}
